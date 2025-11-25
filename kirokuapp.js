@@ -1,6 +1,7 @@
 'use strict';
 
 {
+    
     // 登録ボタンを押したときに同じ名前があれば時間が足され、なければ新しく枠が作られる
     document.querySelector('.recordButton').addEventListener('click', (e) => {
         const nameInput = document.querySelectorAll('input')[0].value.trim();
